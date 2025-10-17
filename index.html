@@ -1,0 +1,125 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Music</title>
+        <link rel="stylesheet" href="./assets/main.css">
+        <link rel="icon" href="./assets/img/favicon.png" type="image/png">
+        <link rel="stylesheet" href="./fonts/fontawesome-free-7.1.0-web/css/all.min.css">
+    </head>
+    <body>
+        <div class="app">
+            <div class="dashboard">
+                <div class="input-header">
+                    <input class= "input-name" type="text" placeholder="Tìm kiếm bài hát, ca sĩ...">
+                </div>
+                <div class="header">
+                    <div class="header_title">Now playing</div>
+                    <div class="header_name">Bài hát</div>
+                </div>
+                <div class="btn-option">
+                    <!-- Volume -->
+                    <div class="volume-wrapper">
+                        <i class="volume-open fa-solid fa-volume-high"></i>
+                        <i class="volume-close fa-solid fa-volume-xmark"></i>
+
+                        <div class="volume-container">
+                            <input type="range" class="volume" min="0" max="1" step="0.01" value="1" orient="vertical">
+                        </div>
+                    </div>
+
+                    <!-- More options -->
+                    <div class="option-music">
+                        <i class="fa-solid fa-ellipsis-h"></i>
+                        <ul class="list-option">
+                            <li class="list-option__item">
+                                <i class="fa-regular fa-heart"></i>
+                                <span>Love songs</span>
+                            </li>
+                            <li class="list-option__item upload_song">
+                                <i class="fa-solid fa-upload"></i>
+                                <span>Upload song</span>
+                            </li>
+                            <li class="list-option__item">
+                                <div class="dark-mode">
+                                    <i class="fa-solid fa-moon"></i>
+                                    <span>Dark mode</span>
+                                </div>
+                                <div class="light-mode">
+                                    <i class="fa-solid fa-sun"></i>
+                                    <span>Light mode</span>  
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="img">
+                    <img class= "cd" src="./assets/img/bai_1.jpg" alt="">
+                </div>
+                <div>
+                    <div class="list-icon">
+                        <div class="list-icon__item">
+                            <i class="repeat-item fa-solid fa-repeat"></i>
+                        </div>
+                        <div class="list-icon__item">
+                            <i class="back-item fa-solid fa-backward-step"></i>
+                        </div>
+                        <div class="list-icon__item btn">
+                            <div class="play-music">
+                                <i class="btn-play fa-solid fa-play"></i>
+                                <i class="btn-pause playing fa-solid fa-pause" ></i>
+                            </div>
+                        </div>
+                        <div class="list-icon__item">
+                            <i class="next-item fa-solid fa-forward-step"></i>
+                        </div>
+                        <div class="list-icon__item">
+                            <i class="random-item fa-solid fa-shuffle"></i>
+                        </div>
+                    </div>
+                    <div class="progress-container">
+                        <input type="range" class="progress" value="0" step="1" min="0" max="100">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal -->
+            <div class="upload-modal">
+                <div class="upload-content">
+                    <h3>Add New Song</h3>
+                    <div class="upload-content__name ">
+                        <label class="upload-content__text">Song name</label>
+                        <input type="text" id="upload-content__input" class="songNameInput" placeholder="Enter song name">
+                    </div>
+                    <div class="upload-content__single">
+                        <label class="upload-content__text text-single">Single</label>
+                        <input type="text" id="upload-content__input" class="singleInput" placeholder="Enter single">
+                    </div>
+                    <div class="upload-content__image">
+                        <label class="upload-content__text">Image</label>
+                        <input type="file" id="songImage" accept="image/*">
+                    </div>
+                    <div class="upload-content__song">
+                        <label class="upload-content__text">Music file</label>
+                        <input type="file" id="songFile" accept="audio/*">
+                    </div>
+
+                    <div class="upload-btns">
+                        <button id="cancelUpload">Cancel</button>
+                        <button id="addSong">Add</button>
+                    </div>
+                </div>
+            </div>
+
+       
+
+            <audio id= "audio" src=""></audio>
+            <div class="music-name">
+                
+            </div>
+
+        </div>
+        <script src="./assets/js.js"></script>
+    </body>
+    </html>
